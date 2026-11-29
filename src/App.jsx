@@ -61,6 +61,7 @@ const dateOptions = {
 		"Love and Cameras in America",
 		"This is England",
 		"Twilight",
+		"Anerican History X",
 	],
 };
 
