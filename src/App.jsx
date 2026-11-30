@@ -65,6 +65,7 @@ const dateOptions = {
 		"Everything Everywhere All at Once".
 		"Ghostbusters 2",
 		"The Thing",
+		"As Above, So Below",
 	],
 };
 
