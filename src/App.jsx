@@ -64,6 +64,7 @@ const dateOptions = {
 		"Anerican History X",
 		"Everything Everywhere All at Once".
 		"Ghostbusters 2",
+		"The Thing",
 	],
 };
 
