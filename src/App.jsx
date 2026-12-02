@@ -66,6 +66,7 @@ const dateOptions = {
 		"Ghostbusters 2",
 		"The Thing",
 		"As Above, So Below",
+		"Spider-Man",
 	],
 };
 
